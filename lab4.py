@@ -205,31 +205,43 @@ print(passengers)
 print("\nUpdated Reservation List:")
 print(passengers)
 
-seats = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
-
-even_seats = [seat for seat in seats if seat % 2 == 0]
-
-print("Available Seats:")
-print(seats)
-
-print("\nEven Numbered Seats:")
-print(even_seats)
-
-trains = {
-    "Rajdhani": 120,
-    "Duronto": 95,
-    "Garib Rath": 40,
-    "Shatabdi": 60
+train = {
+    "Train_Number": 12951,
+    "Train_Name": "Mumbai Rajdhani Express",
+    "Source": "Mumbai",
+    "Destination": "Delhi",
+    "Available_Seats": 120
 }
 
-# Dictionary comprehension
-available_trains = {
-    train: seats
-    for train, seats in trains.items()
-    if seats > 50
+print("Train Information:")
+print(train)
+
+print("\nTrain Number:", train["Train_Number"])
+print("Train Name:", train["Train_Name"])
+print("Source Station:", train["Source"])
+print("Destination Station:", train["Destination"])
+print("Available Seats:", train["Available_Seats"])
+
+train = {
+    "Train_Number": 12951,
+    "Train_Name": "Mumbai Rajdhani Express",
+    "Available_Seats": 120
 }
 
-# Display result
-print("Trains With More Than 50 Seats:")
-print(available_trains)
+print(train)
 
+print("Train Name:", train["Train_Name"])
+print("Available Seats:", train["Available_Seats"])
+
+
+train["Available_Seats"] = 95
+print(train)
+
+train.update({"Platform": 4})
+print(train)
+
+train.pop("Platform")
+print(train)
+
+print("\nUpdated Train Record:")
+print(train)
