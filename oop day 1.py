@@ -42,17 +42,59 @@ print(s2.emp_id,s2.name,s2.salary)
 # s.add(10,20)
         
 #--------------------------------------------------
-class ractangle:
-    def __init__(self,width,length):
+# class ractangle:
+#     def __init__(self,width,length):
         
-         s1 =self.width=width
-         s2=self.length=length
+#          self.width=width
+#          self.length=length
          
-    def area(self):
-        print("area",self.length * self.width)
+#     def area(self):
+#         print("area",self.length * self.width)
         
-    s1.ractangle()
-    print(s1.length*s2.width(12*12))
+#         s1=ractangle(12,23)
+        
+# ~ s1=ractangle()
+# ~ print("area", )
+
+# -----------------------------------------------------------
+#inher
+
+# class employess:
+#     def display_salary(self):
+#          print("salary,40000")
+                 
+
+        
+# class manager(employee) :
+#     def display_bonus(self):  
+#         print("bonus,4000")
+
+# m=manager()
+
+# m.display_salary()
+# m.display_bonus()
+#-----------------------------------------------------------
+
+
+class manager:
+    def display_salary(self):
+         print("salary,40000")
+                 
+
+        
+class employee(manager) :
+    def display_bonus(self):  
+        print("bonus,4000")
+
+m=employee()
+
+m.display_salary()
+m.display_bonus()
+
+
+
+
+    
         
         
         
